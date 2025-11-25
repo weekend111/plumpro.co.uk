@@ -1,0 +1,7 @@
+{
+  "name": "plumpro.co.uk",
+  "description": "The UK's most comprehensive independent plumber directory featuring AI-powered tools and a modern, region-based search experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
